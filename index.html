@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Una tarjeta cristiana personalizada, inspirada en Eclesiastés 3:1.">
+  <meta name="theme-color" content="#f8f5ec">
+  <title>Tiempo de Dios</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="tarjeta.js" defer></script>
+</head>
+<body>
+  <main class="tarjeta">
+    <header class="marca">
+      <span class="marca-icono" aria-hidden="true">✦</span>
+      Tiempo de Dios
+    </header>
+
+    <div class="contenido">
+      <section id="bienvenida" aria-labelledby="titulo">
+        <p class="referencia"><span aria-hidden="true"></span>Eclesiastés 3:1</p>
+        <h1 id="titulo">Todo tiene <em>su tiempo.</em></h1>
+        <p class="descripcion">Una palabra de aliento para la etapa que estás viviendo.</p>
+
+        <form id="formulario">
+          <label for="nombre">Tu nombre</label>
+          <input id="nombre" type="text" autocomplete="given-name" maxlength="60" required placeholder="Ej. Daniela">
+          <button class="boton" type="submit">
+            Ver mi tarjeta <span class="flecha" aria-hidden="true">→</span>
+          </button>
+        </form>
+      </section>
+
+      <section id="mensaje" aria-labelledby="dedicatoria" hidden>
+        <h1 class="dedicatoria" id="dedicatoria" tabindex="-1">Para ti, <em id="destinatario"></em></h1>
+        <figure class="versiculo">
+          <blockquote>
+            <p>“Todo tiene su tiempo, y todo lo que se quiere debajo del cielo tiene su hora.”</p>
+          </blockquote>
+          <figcaption>Eclesiastés 3:1 <span aria-hidden="true">·</span> RVR1960</figcaption>
+        </figure>
+        <p class="descripcion">Que Dios te dé paz en la espera y fuerzas para vivir con fe esta etapa.</p>
+        <button class="volver" id="volver" type="button">
+          <span aria-hidden="true">←</span> Cambiar nombre
+        </button>
+      </section>
+    </div>
+
+    <div class="paisaje" aria-hidden="true">
+      <img src="assets/amanecer.webp" alt="" width="1122" height="1402">
+    </div>
+  </main>
+</body>
+</html>
